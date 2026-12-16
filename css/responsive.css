@@ -1,0 +1,569 @@
+
+/* =================================
+   RESPONSIVE STYLES
+================================= */
+
+/* Tablets */
+
+@media (max-width: 991px) {
+
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .section-title {
+        font-size: 2.3rem;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .btn-primary-custom,
+    .btn-outline-custom {
+        padding: 11px 20px;
+    }
+
+    .custom-card {
+        padding: 22px;
+    }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .section-label {
+        font-size: 0.75rem;
+    }
+
+}
+
+
+/* =================================
+   HERO RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        padding-top: 90px;
+        padding-bottom: 70px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .hero-stats {
+        justify-content: center;
+    }
+
+    .hero-image-container {
+        max-width: 330px;
+    }
+
+    .hero-image-frame {
+        height: 400px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .hero-title {
+        font-size: 2.5rem;
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-stat {
+        text-align: left;
+    }
+
+    .hero-image-container {
+        max-width: 270px;
+    }
+
+    .hero-image-frame {
+        height: 350px;
+    }
+
+    .floating-card {
+        font-size: 0.65rem;
+        padding: 10px;
+    }
+
+    .floating-card-top {
+        left: -25px;
+    }
+
+    .floating-card-bottom {
+        right: -25px;
+    }
+
+    .hero-scroll {
+        display: none;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .hero-title {
+        font-size: 2.1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+    }
+
+    .hero-stats {
+        flex-direction: column;
+        align-items: flex-start;
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+/* =================================
+   ABOUT RESPONSIVENESS
+================================= */
+
+@media (max-width: 991px) {
+
+    .about-section .row {
+        text-align: center;
+    }
+
+    .about-section .section-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .about-card {
+        text-align: left;
+    }
+
+}
+
+/* =================================
+   MOBILE TIMELINE
+================================= */
+
+@media (max-width: 767px) {
+
+    .about-section,
+    .education-section {
+        padding: 65px 0;
+    }
+
+    .about-description {
+        font-size: 0.98rem;
+    }
+
+    .about-card {
+        min-height: 165px;
+        padding: 20px;
+    }
+
+    .about-card h5 {
+        font-size: 0.95rem;
+    }
+
+    .about-card p {
+        font-size: 0.8rem;
+    }
+
+    .timeline {
+        padding-left: 0;
+    }
+
+    .timeline::before {
+        left: 19px;
+    }
+
+    .timeline-item {
+        padding-left: 55px;
+        margin-bottom: 25px;
+    }
+
+    .timeline-marker {
+        left: 0;
+        top: 20px;
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    .timeline-content {
+        padding: 20px;
+    }
+
+    .timeline-content h5 {
+        font-size: 1rem;
+    }
+
+    .timeline-content > p:last-child {
+        font-size: 0.83rem;
+    }
+
+}
+
+    /* =================================
+    EXTRA SMALL PHONES
+    ================================= */
+
+    @media (max-width: 380px) {
+
+        .about-card {
+            padding: 16px;
+        }
+
+        .timeline-item {
+            padding-left: 48px;
+        }
+
+        .timeline-content {
+            padding: 16px;
+        }
+
+        .timeline-content h5 {
+            font-size: 0.93rem;
+        }
+
+    }
+
+
+    /* EXPERIENCE & SKILLS RESPONSIVENESS */
+
+    @media (max-width: 767px) {
+        .experience-card {
+            padding: 22px;
+        }
+
+        .experience-card h3 {
+            font-size: 19px;
+        }
+
+        .experience-card h4 {
+            font-size: 14px;
+        }
+
+        .experience-meta {
+            gap: 10px 15px;
+            font-size: 12px;
+        }
+
+        .experience-icon,
+        .skill-icon {
+            width: 46px;
+            height: 46px;
+            font-size: 21px;
+        }
+
+        .skill-card {
+            padding: 24px;
+        }
+
+        .skill-card h3 {
+            font-size: 18px;
+        }
+    }
+
+    @media (max-width: 380px) {
+        .experience-card {
+            padding: 18px;
+        }
+
+        .experience-card-header {
+            gap: 8px;
+        }
+
+        .experience-card h3 {
+            font-size: 17px;
+        }
+
+        .experience-meta {
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .skill-card {
+            padding: 20px;
+        }
+    }
+
+
+    /* CONTACT RESPONSIVENESS */
+
+    @media (max-width: 767px) {
+        .contact-info-card,
+        .contact-form-card {
+            padding: 24px;
+        }
+
+        .contact-info-card h3,
+        .contact-form-card h3 {
+            font-size: 21px;
+        }
+
+        .contact-info-item strong {
+            font-size: 13px;
+        }
+    }
+
+    @media (max-width: 380px) {
+        .contact-info-card,
+        .contact-form-card {
+            padding: 18px;
+        }
+
+        .contact-icon {
+            width: 42px;
+            height: 42px;
+        }
+
+        .contact-info-item {
+            gap: 10px;
+        }
+    }
+
+
+    /* CERTIFICATE GALLERY RESPONSIVENESS */
+
+    @media (max-width: 767px) {
+        .certificate-image-button {
+            height: 200px;
+        }
+
+        .certificate-content {
+            padding: 20px;
+        }
+
+        .certificate-content h3 {
+            font-size: 18px;
+        }
+
+        .certificate-preview-image {
+            max-height: 65vh;
+        }
+    }
+
+    @media (max-width: 380px) {
+        .certificate-image-button {
+            height: 180px;
+        }
+
+        .certificate-content {
+            padding: 17px;
+        }
+    }
+
+    /* STUDY CORNER RESPONSIVENESS */
+
+    @media (max-width: 767px) {
+        .study-intro {
+            padding: 25px;
+        }
+
+        .study-intro h3 {
+            font-size: 24px;
+        }
+
+        .study-stats {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+        }
+
+        .section-heading-inline h3 {
+            font-size: 21px;
+        }
+
+        .study-subject-card {
+            padding: 23px;
+        }
+
+        .study-resource-card {
+            padding: 20px;
+            gap: 15px;
+        }
+
+        .study-resources {
+            margin-top: 45px;
+        }
+    }
+
+    @media (max-width: 380px) {
+        .study-intro {
+            padding: 19px;
+        }
+
+        .study-stats {
+            grid-template-columns: 1fr;
+        }
+
+        .study-subject-card {
+            padding: 19px;
+        }
+
+        .study-resource-card {
+            padding: 17px;
+            gap: 12px;
+        }
+
+        .study-resource-icon {
+            width: 43px;
+            height: 43px;
+            font-size: 19px;
+        }
+    }
+
+}
+
+/* MCQ RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .mcq-wrapper {
+        padding: 22px 18px;
+        margin-top: 30px;
+    }
+
+    .mcq-question-area {
+        margin: 28px 0 20px;
+    }
+
+    .mcq-question-area h3 {
+        font-size: 19px;
+    }
+
+    .mcq-option {
+        padding: 13px;
+        gap: 10px;
+    }
+
+    .mcq-option-letter {
+        width: 30px;
+        height: 30px;
+    }
+
+    .mcq-actions {
+        flex-direction: column;
+    }
+
+    .mcq-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .mcq-wrapper {
+        padding: 18px 13px;
+    }
+
+    .mcq-topbar {
+        align-items: flex-start;
+    }
+
+    .mcq-question-area h3 {
+        font-size: 17px;
+    }
+
+    .mcq-option-text {
+        font-size: 13px;
+    }
+}
+
+
+/* HERO HEALTH TIP RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .hero-health-tip {
+        right: -15px;
+        width: 215px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .hero-health-tip {
+        top: auto;
+        right: 50%;
+        bottom: -35px;
+        width: min(260px, 85%);
+        padding: 15px;
+        transform: translateX(50%);
+        animation: none;
+    }
+
+    .hero-health-tip::before {
+        top: -9px;
+        left: 50%;
+        transform: translateX(-50%) rotate(135deg);
+    }
+
+    .hero-health-tip.tip-changing {
+        transform: translate(50%, 8px);
+    }
+
+    .hero-image-container {
+        margin-bottom: 55px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .hero-health-tip {
+        width: 90%;
+        padding: 13px;
+    }
+
+    .hero-health-tip p {
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-health-tip {
+        animation: none;
+        transition: none;
+    }
+}
