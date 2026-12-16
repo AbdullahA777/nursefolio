@@ -567,3 +567,20 @@
         transition: none;
     }
 }
+
+
+@media (max-width: 767px) {
+
+    .hero-image-container {
+        max-width: 100%;
+        width: 100%;
+        margin-bottom: 55px;
+    }
+
+    .hero-health-tip {
+        right: 50%;
+        max-width: 90%;
+        width: 260px;
+        transform: translateX(50%);
+    }
+}
