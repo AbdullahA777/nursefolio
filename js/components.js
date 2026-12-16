@@ -150,6 +150,30 @@ const Components = {
                         <div class="col-lg-5 order-1 order-lg-2 mb-5 mb-lg-0">
 
                             <div class="hero-image-container" data-aos="zoom-in">
+                                
+                                <!-- HEALTH TIP SPEECH BUBBLE -->
+                                <div class="hero-health-tip"
+                                    id="hero-health-tip"
+                                    role="status"
+                                    aria-live="polite">
+
+                                    <div class="health-tip-heading">
+                                        <i class="bi bi-heart-pulse-fill"></i>
+                                        <span>Health Tip of the Day</span>
+                                    </div>
+
+                                    <h6 id="health-tip-title">Stay Healthy!</h6>
+
+                                    <p id="health-tip-message">
+                                        A little healthy habit can make a big difference.
+                                    </p>
+
+                                    <span class="health-tip-signature">
+                                        A reminder from your nurse 💚
+                                    </span>
+
+                                </div>
+                                <!-- END HEALTH TIP -->
 
 
                                 <div class="hero-image-frame">
@@ -163,7 +187,7 @@ const Components = {
 
                                 </div>
         
-                                <div class="floating-card floating-card-top">
+                                <!-- <div class="floating-card floating-card-top">
                                     <i class="bi bi-heart-pulse-fill"></i>
                                     <span>Care with Compassion</span>
                                 </div>
@@ -171,7 +195,7 @@ const Components = {
                                 <div class="floating-card floating-card-bottom">
                                     <i class="bi bi-mortarboard-fill"></i>
                                     <span>Future Nursing Professional</span>
-                                </div>
+                                </div>-->
 
                             </div>
                         </div>
