@@ -15,13 +15,11 @@ document.addEventListener("DOMContentLoaded", () => {
             ${Components.hero()}
             ${Components.about()}
             ${Components.education()}
+            ${Components.studyPlanner()}
+            ${Components.flashcards()}
+            ${Components.studyCorner()}
             ${Components.experience()}
             ${Components.skills()}
-            ${Components.certificateGallery()}
-            ${Components.studyCorner()}
-            ${Components.flashcards()}
-            ${Components.mcqPractice()}
-            ${Components.studyPlanner()}
             ${Components.contact()}
         </main>
 
@@ -376,218 +374,218 @@ if (healthTipBox) {
    NURSING MCQ QUIZ LOGIC
 ================================ */
 
-const mcqOptionsContainer = document.getElementById("mcq-options");
+// const mcqOptionsContainer = document.getElementById("mcq-options");
 
-if (mcqOptionsContainer) {
+// if (mcqOptionsContainer) {
 
-    const questions = portfolioData.mcqQuestions || [];
+//     const questions = portfolioData.mcqQuestions || [];
 
-    const categoryElement = document.getElementById("mcq-category");
-    const difficultyElement = document.getElementById("mcq-difficulty");
-    const counterElement = document.getElementById("mcq-counter");
-    const scoreElement = document.getElementById("mcq-score");
-    const progressElement = document.getElementById("mcq-progress-bar");
-    const questionElement = document.getElementById("mcq-question");
-    const feedbackElement = document.getElementById("mcq-feedback");
-    const nextButton = document.getElementById("mcq-next");
-    const restartButton = document.getElementById("mcq-restart");
+//     const categoryElement = document.getElementById("mcq-category");
+//     const difficultyElement = document.getElementById("mcq-difficulty");
+//     const counterElement = document.getElementById("mcq-counter");
+//     const scoreElement = document.getElementById("mcq-score");
+//     const progressElement = document.getElementById("mcq-progress-bar");
+//     const questionElement = document.getElementById("mcq-question");
+//     const feedbackElement = document.getElementById("mcq-feedback");
+//     const nextButton = document.getElementById("mcq-next");
+//     const restartButton = document.getElementById("mcq-restart");
 
-    let currentQuestionIndex = 0;
-    let score = 0;
-    let answered = false;
+//     let currentQuestionIndex = 0;
+//     let score = 0;
+//     let answered = false;
 
-    function renderQuestion() {
+//     function renderQuestion() {
 
-        if (!questions.length) {
-            questionElement.textContent =
-                "No quiz questions are available yet.";
+//         if (!questions.length) {
+//             questionElement.textContent =
+//                 "No quiz questions are available yet.";
 
-            counterElement.textContent = "0 questions";
-            scoreElement.textContent = "Score: 0";
-            nextButton.disabled = true;
+//             counterElement.textContent = "0 questions";
+//             scoreElement.textContent = "Score: 0";
+//             nextButton.disabled = true;
 
-            return;
-        }
+//             return;
+//         }
 
-        const question = questions[currentQuestionIndex];
+//         const question = questions[currentQuestionIndex];
 
-        answered = false;
+//         answered = false;
 
-        categoryElement.textContent = question.category;
-        difficultyElement.textContent = question.difficulty;
+//         categoryElement.textContent = question.category;
+//         difficultyElement.textContent = question.difficulty;
 
-        counterElement.textContent =
-            `Question ${currentQuestionIndex + 1} of ${questions.length}`;
+//         counterElement.textContent =
+//             `Question ${currentQuestionIndex + 1} of ${questions.length}`;
 
-        scoreElement.textContent = `Score: ${score}`;
+//         scoreElement.textContent = `Score: ${score}`;
 
-        progressElement.style.width =
-            `${(currentQuestionIndex / questions.length) * 100}%`;
+//         progressElement.style.width =
+//             `${(currentQuestionIndex / questions.length) * 100}%`;
 
-        questionElement.textContent = question.question;
+//         questionElement.textContent = question.question;
 
-        mcqOptionsContainer.replaceChildren();
+//         mcqOptionsContainer.replaceChildren();
 
-        feedbackElement.hidden = true;
-        feedbackElement.textContent = "";
-        feedbackElement.className = "mcq-feedback";
+//         feedbackElement.hidden = true;
+//         feedbackElement.textContent = "";
+//         feedbackElement.className = "mcq-feedback";
 
-        nextButton.disabled = true;
-        nextButton.hidden = false;
-        nextButton.innerHTML =
-            'Next Question <i class="bi bi-arrow-right ms-2"></i>';
+//         nextButton.disabled = true;
+//         nextButton.hidden = false;
+//         nextButton.innerHTML =
+//             'Next Question <i class="bi bi-arrow-right ms-2"></i>';
 
-        restartButton.hidden = true;
+//         restartButton.hidden = true;
 
-        question.options.forEach((option, index) => {
+//         question.options.forEach((option, index) => {
 
-            const button = document.createElement("button");
+//             const button = document.createElement("button");
 
-            button.type = "button";
-            button.className = "mcq-option";
-            button.dataset.optionIndex = index;
+//             button.type = "button";
+//             button.className = "mcq-option";
+//             button.dataset.optionIndex = index;
 
-            const letter = document.createElement("span");
-            letter.className = "mcq-option-letter";
-            letter.textContent = String.fromCharCode(65 + index);
+//             const letter = document.createElement("span");
+//             letter.className = "mcq-option-letter";
+//             letter.textContent = String.fromCharCode(65 + index);
 
-            const text = document.createElement("span");
-            text.className = "mcq-option-text";
-            text.textContent = option;
+//             const text = document.createElement("span");
+//             text.className = "mcq-option-text";
+//             text.textContent = option;
 
-            const icon = document.createElement("i");
-            icon.className = "bi mcq-option-icon";
+//             const icon = document.createElement("i");
+//             icon.className = "bi mcq-option-icon";
 
-            button.append(letter, text, icon);
+//             button.append(letter, text, icon);
 
-            button.addEventListener("click", () => {
-                checkAnswer(index);
-            });
+//             button.addEventListener("click", () => {
+//                 checkAnswer(index);
+//             });
 
-            mcqOptionsContainer.appendChild(button);
-        });
-    }
+//             mcqOptionsContainer.appendChild(button);
+//         });
+//     }
 
-    function checkAnswer(selectedIndex) {
+//     function checkAnswer(selectedIndex) {
 
-        if (answered) return;
+//         if (answered) return;
 
-        answered = true;
+//         answered = true;
 
-        const question = questions[currentQuestionIndex];
-        const optionButtons =
-            mcqOptionsContainer.querySelectorAll(".mcq-option");
+//         const question = questions[currentQuestionIndex];
+//         const optionButtons =
+//             mcqOptionsContainer.querySelectorAll(".mcq-option");
 
-        const isCorrect = selectedIndex === question.correctAnswer;
+//         const isCorrect = selectedIndex === question.correctAnswer;
 
-        if (isCorrect) {
-            score++;
-        }
+//         if (isCorrect) {
+//             score++;
+//         }
 
-        optionButtons.forEach((button, index) => {
+//         optionButtons.forEach((button, index) => {
 
-            button.disabled = true;
+//             button.disabled = true;
 
-            const icon = button.querySelector(".mcq-option-icon");
+//             const icon = button.querySelector(".mcq-option-icon");
 
-            if (index === question.correctAnswer) {
-                button.classList.add("correct");
-                icon.classList.add("bi-check-circle-fill");
-            } else if (index === selectedIndex) {
-                button.classList.add("incorrect");
-                icon.classList.add("bi-x-circle-fill");
-            }
-        });
+//             if (index === question.correctAnswer) {
+//                 button.classList.add("correct");
+//                 icon.classList.add("bi-check-circle-fill");
+//             } else if (index === selectedIndex) {
+//                 button.classList.add("incorrect");
+//                 icon.classList.add("bi-x-circle-fill");
+//             }
+//         });
 
-        feedbackElement.hidden = false;
+//         feedbackElement.hidden = false;
 
-        feedbackElement.className = isCorrect
-            ? "mcq-feedback correct-feedback"
-            : "mcq-feedback incorrect-feedback";
+//         feedbackElement.className = isCorrect
+//             ? "mcq-feedback correct-feedback"
+//             : "mcq-feedback incorrect-feedback";
 
-        const feedbackTitle = document.createElement("strong");
-        feedbackTitle.textContent = isCorrect
-            ? "Correct answer!"
-            : "Not quite!";
+//         const feedbackTitle = document.createElement("strong");
+//         feedbackTitle.textContent = isCorrect
+//             ? "Correct answer!"
+//             : "Not quite!";
 
-        const feedbackText = document.createElement("p");
-        feedbackText.textContent = question.explanation;
+//         const feedbackText = document.createElement("p");
+//         feedbackText.textContent = question.explanation;
 
-        feedbackElement.replaceChildren(feedbackTitle, feedbackText);
+//         feedbackElement.replaceChildren(feedbackTitle, feedbackText);
 
-        scoreElement.textContent = `Score: ${score}`;
+//         scoreElement.textContent = `Score: ${score}`;
 
-        nextButton.disabled = false;
+//         nextButton.disabled = false;
 
-        if (currentQuestionIndex === questions.length - 1) {
-            nextButton.innerHTML =
-                'View Results <i class="bi bi-trophy ms-2"></i>';
-        }
-    }
+//         if (currentQuestionIndex === questions.length - 1) {
+//             nextButton.innerHTML =
+//                 'View Results <i class="bi bi-trophy ms-2"></i>';
+//         }
+//     }
 
-    function showResults() {
+//     function showResults() {
 
-        questionElement.textContent = "Quiz Completed!";
+//         questionElement.textContent = "Quiz Completed!";
 
-        categoryElement.textContent = "Your Result";
-        difficultyElement.textContent = "Well done!";
+//         categoryElement.textContent = "Your Result";
+//         difficultyElement.textContent = "Well done!";
 
-        counterElement.textContent = "All questions completed";
+//         counterElement.textContent = "All questions completed";
 
-        progressElement.style.width = "100%";
+//         progressElement.style.width = "100%";
 
-        mcqOptionsContainer.replaceChildren();
+//         mcqOptionsContainer.replaceChildren();
 
-        feedbackElement.hidden = false;
-        feedbackElement.className = "mcq-feedback result-feedback";
+//         feedbackElement.hidden = false;
+//         feedbackElement.className = "mcq-feedback result-feedback";
 
-        const percentage = Math.round(
-            (score / questions.length) * 100
-        );
+//         const percentage = Math.round(
+//             (score / questions.length) * 100
+//         );
 
-        const resultTitle = document.createElement("strong");
-        resultTitle.textContent = `You scored ${score} out of ${questions.length}`;
+//         const resultTitle = document.createElement("strong");
+//         resultTitle.textContent = `You scored ${score} out of ${questions.length}`;
 
-        const resultText = document.createElement("p");
-        resultText.textContent = `Your result: ${percentage}%. ${
-            percentage >= 80
-                ? "Excellent work! Keep learning."
-                : percentage >= 50
-                    ? "Good effort! Keep practicing."
-                    : "Keep studying and try again."
-        }`;
+//         const resultText = document.createElement("p");
+//         resultText.textContent = `Your result: ${percentage}%. ${
+//             percentage >= 80
+//                 ? "Excellent work! Keep learning."
+//                 : percentage >= 50
+//                     ? "Good effort! Keep practicing."
+//                     : "Keep studying and try again."
+//         }`;
 
-        feedbackElement.replaceChildren(resultTitle, resultText);
+//         feedbackElement.replaceChildren(resultTitle, resultText);
 
-        nextButton.hidden = true;
-        restartButton.hidden = false;
+//         nextButton.hidden = true;
+//         restartButton.hidden = false;
 
-        scoreElement.textContent = `Final Score: ${score}`;
-    }
+//         scoreElement.textContent = `Final Score: ${score}`;
+//     }
 
-    nextButton.addEventListener("click", () => {
+//     nextButton.addEventListener("click", () => {
 
-        if (!answered) return;
+//         if (!answered) return;
 
-        if (currentQuestionIndex < questions.length - 1) {
-            currentQuestionIndex++;
-            renderQuestion();
-        } else {
-            showResults();
-        }
-    });
+//         if (currentQuestionIndex < questions.length - 1) {
+//             currentQuestionIndex++;
+//             renderQuestion();
+//         } else {
+//             showResults();
+//         }
+//     });
 
-    restartButton.addEventListener("click", () => {
+//     restartButton.addEventListener("click", () => {
 
-        currentQuestionIndex = 0;
-        score = 0;
-        answered = false;
+//         currentQuestionIndex = 0;
+//         score = 0;
+//         answered = false;
 
-        renderQuestion();
-    });
+//         renderQuestion();
+//     });
 
-    renderQuestion();
-}
+//     renderQuestion();
+// }
 
 
 /* ==============================

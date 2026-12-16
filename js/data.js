@@ -5,9 +5,9 @@
 
 const portfolioData = {
 
-    name: "Your Name",
+    name: "Aroosa Latif",
 
-    firstName: "Your Name",
+    firstName: "Aroosa",
 
     title: "BSN Student & Professional Nurse",
 
@@ -16,7 +16,7 @@ const portfolioData = {
     introduction:
         "Dedicated nursing professional and final-year BSN student passionate about compassionate patient care, continuous learning, and making a difference in healthcare.",
 
-    email: "kabdk321@gmail.com",
+    email: "aroosalatif@gmail.com",
 
     phone: "+92 332 6629948",
 
@@ -31,20 +31,20 @@ const portfolioData = {
     education: {
         degree: "Bachelor of Science in Nursing",
         status: "Final Year Student",
-        institution: "Your University",
+        institution: "Medical College, DG Khan",
         graduation: "2027"
     },
 
     experience: {
         position: "Staff Nurse",
-        organization: "Your Hospital",
-        duration: "Add Experience"
+        organization: "DG Hospital",
+        duration: "1 Year"
     },
 
     socialLinks: {
-        linkedin: "https://www.linkedin.com/in/your-profile",
-        instagram: "https://www.instagram.com/your-profile",
-        facebook: "https://www.facebook.com/your-profile"
+        linkedin: "https://www.linkedin.com/in/aroosa-latif",
+        instagram: "https://www.instagram.com/aroosa_latif",
+        facebook: "https://www.facebook.com/aroosa.latif"
     },
 
     /* ABOUT SECTION */
